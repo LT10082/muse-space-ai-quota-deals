@@ -1,0 +1,8 @@
+{
+  "description": "一个收集 AI 免费额度与福利情报的空间，展示今日新增、重磅福利、即将过期、永久免费等分类，用户可以标记已领取和收藏。",
+  "entry": "client/dist/index.html",
+  "name": "AI额度羊毛",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "aie-du-yang-mao"
+}
